@@ -1,0 +1,86 @@
+body {
+  background-color: black;
+  height: 1600px;
+}
+.menyu {
+  background-color: white;
+  width: 1500px;
+  height: 60px;
+  border-radius: 4px;
+  position: fixed;
+  display: flex;
+  align-items: center;
+  top: 7px;
+  cursor: pointer;
+  
+}
+.s {
+  display: flex; 
+  gap: 40px;
+  list-style: none;
+  padding: 0 60px;
+  cursor: pointer;
+}
+.s,li,a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+.f, .g, .h, .j,.l,.k {
+    width: 200px;
+    height: auto;
+    padding: 20px;
+   cursor: pointer;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 100px;
+}
+.rasmlar{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px; 
+   
+
+}
+
+.rasmlar,img {
+    width: 200px; 
+
+}
+
+
+button{
+ background-color: rgb(24, 251, 31);
+ border-radius: 5px;
+ width: 80px;
+ height: 28px;
+ cursor: pointer;
+}
+
+
+pre{
+  color: cyan;
+}
+@media (max-width: 768px) {
+  .menyu {
+    width: 100% !important;
+    left: 0;
+    right: 0;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border-radius: 0;
+  }
+
+  .s {
+    gap: 15px;
+    padding: 0 10px;
+  }
+  .rasmlar img {
+    width: 120px;
+  }
+}

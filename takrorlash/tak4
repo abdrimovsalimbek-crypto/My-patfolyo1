@@ -1,0 +1,404 @@
+for
+
+
+Skip to content
+You said:
+for siklini qanday ishlatiladi ustoz kabi tyushintir
+ChatGPT said:
+Albatta, sizga for siklini ustozdek tushuntirib beraman. Oddiy tilda va hayotiy misollar bilan tushuntiraman.
+
+🎯 1. for sikli nima?
+for sikli — bu biror amalni bir necha marta takrorlash uchun ishlatiladigan buyruq. Misol uchun, agar siz 10 marta “Assalomu alaykum” yozmoqchi bo‘lsangiz, 10 marta yozib o‘tirmasdan for sikli bilan yozsangiz bo‘ladi.
+
+🧠 2. Umumiy tuzilmasi
+Python dasturlash tilida for siklining umumiy ko‘rinishi:
+
+for o'zgaruvchi in ketma-ketlik:
+    # bu yerda kod bo‘ladi
+Bu nimani anglatadi?
+
+o'zgaruvchi — bu har bir aylanishda o‘zgarib turadigan qiymat (masalan, 1, 2, 3,...)
+
+ketma-ketlik — bu ro‘yxat, range(), matn yoki boshqa takrorlanadigan narsa
+
+Ichidagi kod — har bir aylanishda bajariladigan ish
+
+📦 3. range() funksiyasi bilan ishlatish
+Eng ko‘p ishlatiladigani — range() funksiyasi bilan:
+
+for i in range(5):
+    print(i)
+Bu nima qiladi?
+range(5) — bu [0, 1, 2, 3, 4] degan sonlar ro‘yxatini beradi
+
+i — har bir aylanishda shu ro‘yxatdan bir qiymatni oladi
+
+print(i) — har safar i ni chiqaradi
+
+📌 Natija:
+
+0
+1
+2
+3
+4
+🛠 4. Hayotiy misol: 1 dan 10 gacha sonlar yig'indisi
+summa = 0
+for i in range(1, 11):
+    summa += i
+
+print("Yig'indi:", summa)
+🧮 Bu kod 1 dan 10 gacha bo‘lgan sonlarni qo‘shadi.
+
+🔤 5. Ro‘yxat (list) bilan ishlatish
+mevalar = ["olma", "banan", "gilos"]
+
+for meva in mevalar:
+    print(meva)
+📌 Natija:
+
+olma
+banan
+gilos
+💡 Qo‘shimcha maslahatlar:
+✅ Juft sonlarni chiqarish:
+for i in range(2, 21, 2):
+    print(i)
+Bu 2 dan 20 gacha faqat juft sonlarni chiqaradi (2 boshlab, 2 qadam bilan).
+
+✅ Matndagi harflarni chiqarish:
+for harf in "salom":
+    print(harf)
+🧑‍🏫 Xulosa:
+for sikli — bu takroriy ishlarni avtomatlashtirish uchun juda qulay vosita. Dastur yozayotganda bir xil ishni ko‘p marotaba qilish kerak bo‘lsa, for sikli yordam beradi.
+
+Agar sizga uyga vazifa yoki mashq kerak bo‘lsa, bemalol so‘rang — tushunchani mustahkamlab olamiz!
+
+
+
+
+Attach
+
+Search
+
+Study
+
+Voice
+Файл не выбранФайл не выбран
+ChatGPT can make mistakes. Check important info.
+
+
+
+
+
+
+
+
+dict
+
+
+
+
+
+
+
+
+
+Agar sizga uyga vazifa yoki mashq kerak bo‘lsa, bemalol so‘rang — tushunchani mustahkamlab olamiz!
+
+You said:
+endi dictni
+ChatGPT said:
+
+Zo‘r! Endi keling, dict bilan qanday ishlashni for sikli yordamida ustozdek tushuntirib beraman.
+
+🧱 1. dict nima?
+
+dict (lug‘at) — bu kalit (key) va qiymat (value) juftligidan tashkil topgan ma’lumotlar tuzilmasi.
+
+Misol:
+talaba = {
+    "ism": "Ali",
+    "yosh": 20,
+    "kasb": "dasturchi"
+}
+
+
+Bu yerda:
+
+"ism" — bu kalit, "Ali" — uning qiymati
+
+"yosh" — kalit, 20 — qiymati
+
+"kasb" — kalit, "dasturchi" — qiymati
+
+🔁 2. for bilan dict ustida aylanish (3 yo‘li bor)
+✳️ 1-usul: faqat kalitlar ustida
+for kalit in talaba:
+    print(kalit)
+
+
+📌 Bu faqat kalitlarni chiqaradi:
+
+ism
+yosh
+kasb
+
+✳️ 2-usul: kalit va qiymatni alohida olish
+for kalit in talaba:
+    print(kalit, "->", talaba[kalit])
+
+
+📌 Bu kalit va uning qiymatini chiqaradi:
+
+ism -> Ali
+yosh -> 20
+kasb -> dasturchi
+
+✳️ 3-usul: .items() bilan (eng ko‘p ishlatiladigani)
+for kalit, qiymat in talaba.items():
+    print(kalit, ":", qiymat)
+
+
+📌 Bu eng aniq va qulay usul — kalit va qiymatni birga olasiz:
+
+ism : Ali
+yosh : 20
+kasb : dasturchi
+
+🎓 Qo‘shimcha: faqat qiymatlar yoki kalitlar
+
+Faqat qiymatlar: .values()
+
+for qiymat in talaba.values():
+    print(qiymat)
+
+
+Faqat kalitlar: .keys()
+
+for kalit in talaba.keys():
+    print(kalit)
+
+🛠 Hayotiy misol: Baholar lug‘ati
+baholar = {
+    "Ali": 5,
+    "Vali": 4,
+    "Sami": 3
+}
+
+for ism, baho in baholar.items():
+    print(ism, "ning bahosi:", baho)
+
+
+📌 Natija:
+
+Ali ning bahosi: 5
+Vali ning bahosi: 4
+Sami ning bahosi: 3
+
+
+
+
+
+nesting
+
+
+
+
+Zo‘r savol! Dasturlashda nesting — bu juda muhim tushuncha. Ustozdek tushuntiraman — hayotiy va oddiy tilda, zeriktirmasdan 😊
+
+🧠 Nesting nima?
+🔤 Lug‘aviy ma’nosi:
+
+nest — ingliz tilida “inqush uyasi” degani.
+nesting esa — ichma-ich joylashtirish degani.
+
+📌 Dasturlashda:
+
+nesting — bu bir strukturani boshqasining ichiga joylashtirish.
+
+🔢 Misollar bilan tushunamiz:
+📦 1. List ichida list (ya’ni nested list)
+sonlar = [[1, 2], [3, 4], [5, 6]]
+
+
+Bu yerda:
+
+sonlar — bu bitta katta ro‘yxat
+
+Uning ichida 3 ta kichik ro‘yxat bor
+
+Aylanish:
+
+for juft in sonlar:
+    for son in juft:
+        print(son)
+
+
+📌 Natija:
+
+1
+2
+3
+4
+5
+6
+
+📘 2. Dict ichida dict (ya’ni nested dictionary)
+talabalar = {
+    "Ali": {"yosh": 20, "kurs": 2},
+    "Vali": {"yosh": 21, "kurs": 3}
+}
+
+
+Bu yerda:
+
+Ali va Vali — kalitlar
+
+Har biri uchun qiymat — yana bitta dict (ya’ni ichki ma’lumotlar)
+
+Chiqarish:
+
+for ism, info in talabalar.items():
+    print(ism)
+    for kalit, qiymat in info.items():
+        print(" ", kalit, ":", qiymat)
+
+
+📌 Natija:
+
+Ali
+  yosh : 20
+  kurs : 2
+Vali
+  yosh : 21
+  kurs : 3
+
+💡 3. if ichida if (nested if)
+yosh = 18
+ism = "Ali"
+
+if yosh >= 18:
+    if ism == "Ali":
+        print("Ali katta yoshda!")
+
+
+Bu yerda if ning ichida yana if bor → bu ham nesting.
+\
+
+
+
+
+
+
+
+def
+
+
+
+
+
+
+
+Funksiya — bu biror vazifani bajaradigan, nomlangan kod bo‘lagi.
+
+Ya'ni, biror kodni bir necha marta yozmasdan, bitta joyga yozib, qayta-qayta chaqirish uchun ishlatiladi.
+
+🧮 2. Hayotiy misol:
+
+🔧 Tasavvur qiling: sizda “choy tayyorlash” funksiyasi bor. Har safar choy tayyorlashda:
+
+suv quyasiz,
+
+qaynatasiz,
+
+choy solasiz,
+
+damlaysiz.
+
+Bu ishlarni har safar alohida yozmaymiz — bitta funksiya yozamiz, keyin chaqirib ishlatamiz.
+
+🔤 3. Python’da funks
+You said:
+def
+ChatGPT said:
+
+Zo‘r! Endi keling, sizga def — ya'ni funksiya yozish nima ekanini ustozdek, oddiy va hayotiy misollar bilan tushuntirib beraman.
+
+🎯 1. Funksiya (def) nima?
+
+Funksiya — bu dasturdagi biror takrorlanuvchi kodni bitta joyda yozib, kerak bo‘lganda chaqirib ishlatish uchun qulay usul.
+
+Xuddi oshpazning retseptlari kabi:
+
+Har safar sho‘rva qilish uchun boshidan yozmaydi.
+
+Retsept bor → kerak bo‘lsa, ishlatadi.
+
+Shunday qilib, def — funksiyani yaratish kalit so‘zi.
+
+🧱 2. Funksiya yozish sintaksisi (tuzilishi)
+def funksiya_nomi():
+    # bajariladigan kodlar
+
+
+def — funksiya e'lon qilish
+
+funksiya_nomi — o‘zingiz xohlagan nom (masalan: salom_ber, hisobla, yigindi)
+
+() — funksiyaga beriladigan ma’lumotlar (agar kerak bo‘lsa)
+
+: — majburiy
+
+Pastki qatorda — funksiyaning bajaradigan ishlari (indented, ya’ni ichkariga surilgan bo‘lishi kerak)
+
+🔊 3. Eng oddiy misol:
+def salom_ber():
+    print("Assalomu alaykum!")
+
+
+📞 Chaqarish (ya'ni ishlatish):
+
+salom_ber()
+
+
+📌 Natija:
+
+Assalomu alaykum!
+
+🔢 4. Parametrli funksiya
+def salom_ber(ism):
+    print(f"Salom, {ism}!")
+
+
+📞 Chaqarish:
+
+salom_ber("Ali")
+salom_ber("Vali")
+
+
+📌 Natija:
+
+Salom, Ali!
+Salom, Vali!
+
+➕ 5. Qiymat qaytaruvchi funksiya (return)
+def kvadrat(son):
+    return son ** 2
+
+
+📞 Foydalanish:
+
+natija = kvadrat(5)
+print(natija)
+
+
+📌 Natija:
+
+25
+
+🧮 6. Bir nechta parametrli funksiya
+def yigindi(a, b):
+    return a + b
+
+print(yigindi(3, 7))  # 10
